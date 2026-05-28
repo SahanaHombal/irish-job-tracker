@@ -1,32 +1,44 @@
 # 🇮🇪 Irish Job Market Tracker
 
-A full-stack data project analysing the Irish tech job market — built to demonstrate
-skills for **Junior Data Analyst** and **Junior Software Developer** roles.
+![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Flask](https://img.shields.io/badge/API-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Excel](https://img.shields.io/badge/Dashboard-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Complete-00d4aa?style=flat-square)
+
+> An end-to-end data pipeline and REST API analysing **500 Irish tech job listings** — built to demonstrate skills for Junior Data Analyst and Junior Software Developer roles in Ireland.
 
 ---
 
-## 📊 What This Project Does
+## 📊 Live Dashboard
 
-Collects, stores, analyses, and visualises Irish job market data to answer:
+Open `dashboard/index.html` in your browser to see the interactive web dashboard.
 
-- What are the **top 10 in-demand skills** for tech roles in Ireland?
-- What is the **average salary** by role and county?
-- Which **counties** have the most job listings?
-- What is the **remote/hybrid/on-site** split?
-- Which **companies** are hiring the most junior talent?
+---
+
+## 🎯 Business Questions Answered
+
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What are the top 10 most in-demand skills? | SQL (289), Python (170), REST APIs (157) |
+| 2 | What is the average salary by role? | Data Engineer €62k → Junior Data Analyst €32k |
+| 3 | Which counties have the most listings? | Dublin 32%, Cork 16%, Kildare 10% |
+| 4 | What is the remote/hybrid/on-site split? | 34% Remote, 33% Hybrid, 33% On-site |
+| 5 | Which companies sponsor visas for junior roles? | Google, Amazon, Microsoft, Meta, HubSpot + more |
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology | Why |
-|-------|-----------|-----|
-| Data Storage | SQLite | Lightweight SQL database |
-| Data Processing | Python + Pandas | ETL pipeline & cleaning |
-| Analysis | SQL + Pandas | Querying & aggregating |
-| Visualisation | Power BI / Excel | Interactive dashboards |
-| API | Flask (Python) | REST endpoints for live data |
-| Version Control | Git + GitHub | Industry standard |
+| Layer | Technology | Purpose |
+|-------|-----------|---------|
+| **Data Generation** | Python + Faker | Realistic Irish job dataset |
+| **Database** | SQLite | Structured storage with 3 normalised tables |
+| **ETL Pipeline** | Python + Pandas | Extract → Clean → Load |
+| **Analysis** | SQL + Pandas | Answering business questions |
+| **Dashboard** | Excel + HTML/Chart.js | Visual reporting |
+| **API** | Flask (Python) | 6 REST endpoints serving live data |
+| **Version Control** | Git + GitHub | Full project history |
 
 ---
 
@@ -34,22 +46,24 @@ Collects, stores, analyses, and visualises Irish job market data to answer:
 
 ```
 irish-job-tracker/
-├── data/
-│   ├── generate_dataset.py   # Generates the dataset
-│   └── irish_jobs.csv        # Raw job listings data (500 rows)
-├── db/
-│   ├── schema.sql            # Database schema + useful queries
-│   └── jobs.db               # SQLite database (auto-generated)
-├── notebooks/
-│   └── analysis.py           # Core analysis: answers 4 business questions
-├── pipeline/
-│   └── etl.py                # ETL: CSV → Clean → SQLite
-├── api/
-│   └── app.py                # Flask REST API (6 endpoints)
-├── dashboard/
-│   └── (Power BI .pbix file) # Interactive dashboard
-├── exports/
-│   └── *.csv                 # Query results exported for Excel/Power BI
+├── 📂 data/
+│   ├── generate_dataset.py     # Generates 500 realistic Irish job listings
+│   └── irish_jobs.csv          # Raw dataset
+├── 📂 db/
+│   ├── schema.sql              # Database schema + commented SQL queries
+│   └── jobs.db                 # SQLite database (auto-generated)
+├── 📂 pipeline/
+│   └── etl.py                  # ETL: CSV → Clean → SQLite (3 tables, 2288 skill rows)
+├── 📂 notebooks/
+│   └── analysis.py             # Core analysis answering 6 business questions
+├── 📂 api/
+│   └── app.py                  # Flask REST API with 6 endpoints
+├── 📂 dashboard/
+│   ├── index.html              # Interactive web dashboard
+│   ├── irish_jobs_dashboard.xlsx
+│   └── DASHBOARD_GUIDE.md
+├── 📂 exports/
+│   └── *.csv                   # Query results for Excel/Power BI
 └── README.md
 ```
 
@@ -57,73 +71,53 @@ irish-job-tracker/
 
 ## 🚀 How to Run
 
-### 1. Clone the repo
-```bash
-git clone https://github.com/YOUR_USERNAME/irish-job-tracker.git
-cd irish-job-tracker
-```
-
-### 2. Install dependencies
 ```bash
 pip install pandas flask faker
-```
-
-### 3. Generate the dataset
-```bash
 python data/generate_dataset.py
-```
-
-### 4. Run the ETL pipeline
-```bash
 python pipeline/etl.py
-```
-
-### 5. Run the analysis
-```bash
 python notebooks/analysis.py
+python api/app.py   # → http://localhost:5000
 ```
 
-### 6. Start the API
-```bash
-python api/app.py
-# API runs at http://localhost:5000
-```
+Open `dashboard/index.html` in any browser for the visual dashboard.
 
 ---
 
 ## 🔌 API Endpoints
 
-| Endpoint | Description |
-|----------|-------------|
-| `GET /` | Welcome + list of endpoints |
-| `GET /top-skills?limit=10` | Top N in-demand skills |
-| `GET /salary-by-role` | Avg/min/max salary per role |
-| `GET /listings-by-county` | Job listings per county |
-| `GET /remote-breakdown` | Remote / Hybrid / On-site split |
-| `GET /junior-roles` | Junior roles salary & demand |
-| `GET /companies?limit=10` | Top hiring companies |
+```
+GET /                        → Project info + endpoint list
+GET /top-skills?limit=10     → Top N in-demand skills
+GET /salary-by-role          → Avg/min/max salary per role
+GET /listings-by-county      → Job count per county
+GET /remote-breakdown        → Remote / Hybrid / On-site split
+GET /junior-roles            → Junior roles salary & demand
+GET /companies?limit=10      → Top hiring companies
+```
 
 ---
 
 ## 📈 Key Findings
 
-- **SQL** is the #1 most in-demand skill across all roles in Ireland
-- **Dublin** accounts for ~32% of all listings
-- **Data Engineers** earn the highest average salary (~€62k)
-- **Junior Data Analyst** average salary: ~€32k
-- **Junior Software Developer** average salary: ~€36k
-- Remote or hybrid options available in ~67% of listings
+- **SQL** is Ireland's most in-demand tech skill — 289 of 500 listings require it
+- **67%** of Irish tech roles offer remote or hybrid work
+- **Dublin** holds 32% of listings — Cork (16%) is a strong alternative
+- Junior roles attract **~150 applicants** on average — portfolio quality matters
+- **Data Engineers** earn nearly **2x** more than Junior Data Analysts (€62k vs €32k)
 
 ---
 
-## 🎯 Skills Demonstrated
+## 💼 Skills Demonstrated
 
-**Data Analyst:** SQL, Python (Pandas), ETL, data cleaning, Power BI, Excel, data storytelling
+**Data Analyst:** SQL (JOINs, aggregations), Python (Pandas, ETL), data cleaning, Excel dashboards, insight generation
 
-**Software Developer:** Python, REST API design (Flask), database schema design, Git, clean code
+**Software Developer:** Python, REST API design (Flask), database schema design, Git/GitHub, clean modular code
 
 ---
 
-## 👤 Author
+## 👤 About
 
-Your Name — [LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
+**Sahana Hombal** — Aspiring Data Analyst & Software Developer based in Ireland.
+
+[![GitHub](https://img.shields.io/badge/GitHub-SahanaHombal-181717?style=flat-square&logo=github)](https://github.com/SahanaHombal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com)
