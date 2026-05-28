@@ -1,0 +1,501 @@
+job_id,company,role,county,salary_eur,experience_years_required,skills_required,remote_option,posted_date,applicants
+1,Meta Dublin,Data Analyst,Kildare,38819,2,"Tableau, Python, Data Modelling, SQL, Excel",Yes,2026-02-07,116
+2,IBM Ireland,Software Developer,Remote,61559,3,"Git, REST APIs, SQL",No,2026-01-07,147
+3,Microsoft Ireland,Junior Data Analyst,Dublin,30615,2,"Data Cleaning, Power BI, Excel, Statistics, Pivot Tables, SQL",No,2026-02-18,140
+4,Intercom,Junior Data Analyst,Cork,35527,2,"Pivot Tables, SQL, Tableau",Hybrid,2025-12-17,103
+5,Mastercard Dublin,Data Analyst,Galway,39501,4,"Excel, SQL, Python, Data Modelling",Yes,2026-03-16,194
+6,Oracle Ireland,Junior BI Developer,Dublin,33432,2,"ETL, Power BI, SQL, DAX, Data Modelling",Hybrid,2026-01-28,290
+7,AIB,Software Developer,Cork,67433,6,"Python, JavaScript, CI/CD, Java, Git",Hybrid,2026-05-10,166
+8,Indeed Dublin,Software Developer,Dublin,66477,4,"SQL, REST APIs, Git, JavaScript, Java, Python",Hybrid,2026-01-03,224
+9,Accenture Ireland,Full Stack Developer,Dublin,61087,3,"React, REST APIs, Git, SQL, JavaScript",Hybrid,2026-04-28,221
+10,Indeed Dublin,Full Stack Developer,Meath,50081,4,"SQL, Git, REST APIs, Node.js, Docker, JavaScript",Hybrid,2026-04-27,179
+11,HubSpot Dublin,Data Analyst,Dublin,47617,6,"Power BI, Tableau, SQL, DAX, Python, Excel",Hybrid,2025-12-17,106
+12,Salesforce Dublin,Junior Software Developer,Dublin,36126,2,"Python, CSS, Git, HTML",Yes,2026-04-28,34
+13,Accenture Ireland,Software Developer,Dublin,63591,3,"JavaScript, REST APIs, Git",Hybrid,2026-01-10,248
+14,AIB,Backend Developer,Remote,50410,4,"REST APIs, AWS, Docker, Java, SQL",No,2025-12-01,196
+15,Bank of Ireland,Frontend Developer,Kildare,56959,6,"JavaScript, React, Git, REST APIs, TypeScript, CSS",Yes,2026-01-05,8
+16,Stripe Ireland,Data Analyst,Waterford,39929,5,"Python, SQL, Power BI, Data Modelling",Yes,2026-03-27,281
+17,IBM Ireland,Junior Software Developer,Dublin,41851,2,"HTML, SQL, Agile, REST APIs, JavaScript, Python",No,2025-12-09,215
+18,AIB,Frontend Developer,Dublin,41775,3,"JavaScript, CSS, HTML",Hybrid,2026-03-24,234
+19,Microsoft Ireland,Junior Software Developer,Limerick,36912,0,"CSS, HTML, JavaScript, Python",Hybrid,2026-01-06,281
+20,Meta Dublin,Junior Data Analyst,Dublin,29528,1,"Power BI, Python, Pivot Tables, Data Cleaning",No,2026-02-13,6
+21,Meta Dublin,Data Engineer,Cork,58690,6,"Spark, AWS, ETL, Airflow, Python, Docker",Hybrid,2026-04-01,282
+22,Deloitte Ireland,Junior Data Analyst,Waterford,33138,0,"SQL, Tableau, Python",Hybrid,2026-01-11,46
+23,Zendesk Dublin,Junior Software Developer,Kildare,31122,0,"HTML, Agile, Python",Hybrid,2026-03-24,46
+24,HubSpot Dublin,Data Engineer,Galway,71540,5,"Spark, SQL, Docker, Airflow, AWS",No,2026-04-23,42
+25,Accenture Ireland,Junior Data Analyst,Waterford,35508,2,"Excel, Tableau, Statistics",Yes,2026-03-20,130
+26,Google Ireland,Junior BI Developer,Meath,34669,2,"Excel, Data Modelling, DAX, ETL",Hybrid,2026-01-11,58
+27,HubSpot Dublin,Junior Software Developer,Dublin,34333,1,"JavaScript, REST APIs, CSS",Hybrid,2026-03-18,180
+28,Google Ireland,Software Developer,Cork,67527,4,"CI/CD, Java, Python, REST APIs, Git",Yes,2026-05-15,139
+29,Accenture Ireland,Junior Software Developer,Kildare,37239,3,"Python, Agile, SQL, JavaScript, REST APIs, CSS",Yes,2026-01-05,26
+30,Salesforce Dublin,Business Analyst,Meath,46948,6,"Power BI, SQL, Stakeholder Management",No,2026-04-30,84
+31,Bank of Ireland,Software Developer,Galway,50324,4,"SQL, Python, JavaScript, Java",Yes,2025-12-06,60
+32,AIB,Data Engineer,Dublin,51268,5,"SQL, Docker, AWS, Spark, Airflow, Python",No,2026-05-20,147
+33,Deloitte Ireland,Data Analyst,Dublin,47146,6,"Data Modelling, ETL, Excel, Power BI, SQL",No,2026-03-21,24
+34,AIB,Data Analyst,Galway,52239,4,"ETL, Tableau, Excel, DAX, SQL",Yes,2025-12-30,228
+35,Microsoft Ireland,Junior Data Analyst,Kildare,36518,2,"Data Cleaning, Python, SQL, Power BI",Hybrid,2026-03-07,163
+36,Deloitte Ireland,Data Engineer,Meath,60688,6,"Airflow, Spark, ETL, SQL, Python, AWS",Hybrid,2026-02-18,159
+37,Intercom,Data Engineer,Galway,67954,4,"Spark, Docker, SQL",No,2025-12-29,231
+38,HubSpot Dublin,Frontend Developer,Dublin,47002,3,"REST APIs, Git, React, JavaScript, TypeScript, HTML",Yes,2026-03-27,80
+39,Zendesk Dublin,Junior Data Analyst,Galway,28757,1,"Statistics, Tableau, SQL, Python",Hybrid,2025-12-16,201
+40,Deloitte Ireland,Frontend Developer,Galway,53095,6,"React, Git, JavaScript, TypeScript",No,2026-03-31,30
+41,Indeed Dublin,Backend Developer,Meath,53165,6,"Docker, Java, AWS",No,2026-01-11,231
+42,Bank of Ireland,Full Stack Developer,Limerick,71569,4,"REST APIs, Git, SQL, React, Node.js, Docker",Hybrid,2026-03-21,253
+43,Amazon AWS Ireland,Software Developer,Cork,53998,3,"JavaScript, REST APIs, Java, CI/CD, SQL, Docker",Yes,2026-01-08,123
+44,Indeed Dublin,Data Engineer,Galway,72739,5,"Airflow, SQL, Python, AWS",No,2026-03-03,36
+45,Oracle Ireland,Software Developer,Cork,58767,5,"Python, SQL, Docker, Git, REST APIs, CI/CD",Hybrid,2026-03-11,284
+46,Oracle Ireland,Full Stack Developer,Cork,55226,3,"React, Node.js, SQL, Git, JavaScript, REST APIs",No,2025-12-06,70
+47,Amazon AWS Ireland,Full Stack Developer,Meath,65502,5,"SQL, Git, Docker",Yes,2026-05-20,241
+48,Stripe Ireland,Junior Software Developer,Cork,30823,3,"SQL, Git, JavaScript, HTML, Agile",No,2026-02-18,46
+49,Google Ireland,Frontend Developer,Meath,40635,3,"HTML, React, JavaScript",Yes,2026-05-16,15
+50,Stripe Ireland,Full Stack Developer,Limerick,52993,4,"React, SQL, JavaScript, REST APIs",Yes,2025-11-28,63
+51,Oracle Ireland,Junior Software Developer,Meath,35096,1,"Python, Git, CSS",Yes,2026-02-19,129
+52,Salesforce Dublin,Data Analyst,Galway,47882,2,"SQL, Power BI, Excel",Hybrid,2025-12-08,179
+53,Stripe Ireland,Junior Data Analyst,Dublin,34882,3,"Excel, Python, Power BI, Pivot Tables, Statistics, Tableau",No,2026-01-13,228
+54,Zendesk Dublin,Full Stack Developer,Dublin,56794,6,"REST APIs, React, JavaScript, Node.js, Docker",Hybrid,2026-01-28,199
+55,Intercom,Junior BI Developer,Cork,30470,2,"DAX, SQL, Excel, Power BI, Data Modelling, ETL",Hybrid,2026-03-16,10
+56,Bank of Ireland,Backend Developer,Limerick,51260,5,"Java, Git, Docker",Hybrid,2026-01-04,256
+57,HubSpot Dublin,Frontend Developer,Remote,40565,6,"HTML, React, CSS",No,2026-03-25,247
+58,Stripe Ireland,Backend Developer,Remote,62397,4,"Docker, Git, REST APIs, SQL, Java",No,2026-01-30,123
+59,Stripe Ireland,Data Analyst,Dublin,44310,6,"Python, ETL, Excel, DAX, Data Modelling",Hybrid,2026-01-23,149
+60,Accenture Ireland,Data Analyst,Remote,44360,4,"Tableau, Power BI, Python, Data Modelling, SQL",Yes,2026-01-10,32
+61,LinkedIn Dublin,Backend Developer,Kildare,54572,5,"Git, Docker, Python, REST APIs",No,2026-03-15,179
+62,Meta Dublin,Junior Software Developer,Dublin,30841,1,"Agile, Python, SQL, HTML, CSS",Yes,2025-12-30,293
+63,Mastercard Dublin,Business Analyst,Waterford,37791,5,"Excel, JIRA, Agile, SQL",No,2026-02-18,224
+64,AIB,Business Analyst,Dublin,53632,4,"JIRA, Stakeholder Management, Excel",Hybrid,2025-12-17,46
+65,Intercom,Junior Software Developer,Limerick,33929,3,"JavaScript, Agile, Python, HTML",No,2025-12-01,21
+66,AIB,Software Developer,Meath,54440,5,"CI/CD, Python, REST APIs, JavaScript, Java",Yes,2025-12-27,283
+67,HubSpot Dublin,Software Developer,Dublin,66221,6,"Docker, SQL, JavaScript, Python",Hybrid,2026-04-14,296
+68,Stripe Ireland,Business Analyst,Remote,49390,6,"Agile, Stakeholder Management, Power BI",Hybrid,2026-02-12,257
+69,Google Ireland,Frontend Developer,Kildare,42635,2,"CSS, Git, HTML",Yes,2026-03-23,299
+70,Stripe Ireland,Full Stack Developer,Meath,48679,3,"Git, JavaScript, React, SQL, Node.js",Hybrid,2026-02-02,228
+71,IBM Ireland,Frontend Developer,Dublin,42989,5,"HTML, CSS, REST APIs, TypeScript, Git, JavaScript",No,2026-03-03,210
+72,Indeed Dublin,Backend Developer,Waterford,46202,5,"Python, SQL, Git, REST APIs, AWS, Java",No,2026-05-26,32
+73,Accenture Ireland,Software Developer,Cork,61988,4,"CI/CD, REST APIs, Git, Python, JavaScript",No,2026-01-06,253
+74,Amazon AWS Ireland,Data Analyst,Waterford,38945,3,"Power BI, DAX, Excel, SQL",Yes,2026-02-11,241
+75,Mastercard Dublin,Data Analyst,Limerick,43045,6,"Excel, DAX, ETL, Power BI, Tableau, Python",Yes,2026-03-25,201
+76,Google Ireland,Software Developer,Waterford,64640,4,"JavaScript, Java, Git, SQL",Hybrid,2026-03-19,157
+77,Oracle Ireland,Full Stack Developer,Waterford,67002,5,"REST APIs, React, SQL, Git, Docker, Node.js",No,2026-01-07,101
+78,Oracle Ireland,Software Developer,Limerick,63736,3,"Git, SQL, CI/CD, Python, Java, REST APIs",No,2026-02-18,23
+79,IBM Ireland,Junior Software Developer,Dublin,38229,1,"JavaScript, SQL, HTML, Python, REST APIs",Yes,2026-04-20,245
+80,Intercom,Business Analyst,Waterford,46093,2,"Stakeholder Management, Excel, Power BI, Agile, SQL, JIRA",Yes,2026-05-17,152
+81,Mastercard Dublin,Software Developer,Remote,69470,3,"SQL, Python, REST APIs",Hybrid,2026-05-01,158
+82,Wayfair Ireland,Junior Data Analyst,Dublin,28753,3,"SQL, Power BI, Pivot Tables, Data Cleaning, Python",Hybrid,2026-03-25,97
+83,Zendesk Dublin,Junior Software Developer,Dublin,32868,1,"SQL, CSS, REST APIs",Yes,2026-01-19,241
+84,Amazon AWS Ireland,Business Analyst,Waterford,50059,5,"Stakeholder Management, Excel, Agile, Power BI, JIRA",No,2026-04-16,158
+85,Oracle Ireland,Data Engineer,Dublin,72620,6,"AWS, Spark, SQL, Docker, ETL",No,2026-03-27,299
+86,Zendesk Dublin,Business Analyst,Cork,44674,2,"Visio, Stakeholder Management, Agile",Hybrid,2026-05-24,259
+87,Accenture Ireland,Business Analyst,Remote,42540,2,"SQL, Stakeholder Management, Visio, Power BI, Agile",Hybrid,2025-12-09,25
+88,Workday Ireland,Business Analyst,Dublin,49444,5,"JIRA, Power BI, SQL",Yes,2026-03-12,107
+89,Microsoft Ireland,Junior Software Developer,Cork,38837,3,"CSS, SQL, JavaScript, Git, HTML",Yes,2026-03-01,77
+90,Salesforce Dublin,Software Developer,Dublin,67161,4,"REST APIs, Python, Git, SQL, Java, CI/CD",Hybrid,2026-01-30,200
+91,Amazon AWS Ireland,Junior BI Developer,Dublin,31775,3,"Excel, Power BI, DAX, ETL",Hybrid,2025-12-12,159
+92,Bank of Ireland,Data Engineer,Dublin,53823,6,"Python, Docker, Spark, AWS",Yes,2026-05-02,203
+93,IBM Ireland,Frontend Developer,Limerick,52157,4,"TypeScript, Git, React, CSS, HTML, JavaScript",Yes,2025-12-20,194
+94,Meta Dublin,Software Developer,Meath,59528,5,"Git, SQL, Java, Python, REST APIs, CI/CD",No,2026-02-24,102
+95,Meta Dublin,Data Analyst,Kildare,52900,4,"Tableau, ETL, Data Modelling",Yes,2026-05-21,69
+96,Bank of Ireland,Full Stack Developer,Kildare,54724,4,"REST APIs, Git, React",Yes,2026-04-01,6
+97,Accenture Ireland,Business Analyst,Meath,39741,2,"JIRA, Power BI, SQL, Excel",No,2026-05-20,126
+98,Wayfair Ireland,Full Stack Developer,Dublin,58609,2,"React, Node.js, JavaScript",Hybrid,2026-02-08,37
+99,Meta Dublin,Frontend Developer,Dublin,54689,6,"TypeScript, REST APIs, JavaScript, CSS, HTML",No,2025-12-20,239
+100,Amazon AWS Ireland,Junior Data Analyst,Limerick,28996,2,"Pivot Tables, Python, Data Cleaning, SQL, Statistics, Power BI",Hybrid,2026-05-08,80
+101,Intercom,Data Analyst,Limerick,42135,5,"ETL, Tableau, Excel, DAX, Power BI",Yes,2026-01-17,63
+102,Workday Ireland,Backend Developer,Galway,52045,5,"Docker, Java, AWS, SQL, Git, REST APIs",No,2026-05-02,135
+103,Accenture Ireland,Junior BI Developer,Remote,32500,0,"Power BI, ETL, Data Modelling, Excel, SQL, DAX",Hybrid,2026-02-20,292
+104,HubSpot Dublin,Backend Developer,Remote,55801,6,"Docker, SQL, AWS",No,2026-05-13,185
+105,Indeed Dublin,Data Analyst,Dublin,54626,4,"Power BI, ETL, Tableau, Python",Yes,2026-02-26,147
+106,Stripe Ireland,Full Stack Developer,Dublin,55410,4,"REST APIs, Git, Docker, JavaScript, Node.js, React",No,2026-04-10,184
+107,AIB,Junior Data Analyst,Dublin,30972,3,"Pivot Tables, SQL, Excel, Statistics",No,2026-01-11,237
+108,Meta Dublin,Junior BI Developer,Dublin,32578,0,"DAX, ETL, Power BI, Excel, Data Modelling",No,2025-12-19,231
+109,Zendesk Dublin,Data Engineer,Dublin,65914,5,"AWS, Spark, SQL, Python, ETL, Airflow",Hybrid,2026-03-15,162
+110,Workday Ireland,Junior Data Analyst,Cork,31612,0,"SQL, Statistics, Excel, Power BI, Data Cleaning, Pivot Tables",Yes,2026-03-13,259
+111,Meta Dublin,Data Engineer,Dublin,55757,5,"AWS, ETL, SQL, Spark",Yes,2026-02-14,240
+112,Workday Ireland,Data Analyst,Galway,48258,3,"Data Modelling, ETL, DAX, Tableau, Power BI, SQL",Hybrid,2026-05-21,240
+113,Workday Ireland,Junior BI Developer,Galway,31443,1,"Power BI, SQL, Excel, DAX, Data Modelling, ETL",No,2026-03-08,91
+114,Accenture Ireland,Data Analyst,Cork,54727,3,"Tableau, Data Modelling, Power BI",Yes,2025-12-12,79
+115,Mastercard Dublin,Business Analyst,Meath,41464,6,"JIRA, SQL, Excel, Stakeholder Management",Hybrid,2026-01-20,234
+116,Mastercard Dublin,Full Stack Developer,Dublin,69069,4,"REST APIs, Docker, Node.js, React, SQL",No,2026-01-26,33
+117,Salesforce Dublin,Junior BI Developer,Dublin,38312,2,"DAX, Excel, Data Modelling",Yes,2026-05-12,51
+118,LinkedIn Dublin,Full Stack Developer,Cork,67466,6,"SQL, Git, Docker, JavaScript, React, REST APIs",Yes,2025-12-23,36
+119,Mastercard Dublin,Frontend Developer,Dublin,43391,6,"Git, JavaScript, TypeScript, React, REST APIs",Hybrid,2026-02-03,86
+120,Workday Ireland,Junior BI Developer,Meath,36108,0,"Excel, ETL, DAX, Data Modelling, Power BI",No,2025-12-12,53
+121,Accenture Ireland,Backend Developer,Kildare,67229,4,"SQL, AWS, REST APIs, Java, Docker, Python",No,2025-12-08,205
+122,Accenture Ireland,Junior Software Developer,Meath,39749,0,"CSS, Agile, HTML",Hybrid,2026-03-03,221
+123,LinkedIn Dublin,Backend Developer,Dublin,56856,3,"SQL, AWS, Java",Yes,2026-02-28,75
+124,Intercom,Junior Software Developer,Meath,31264,1,"JavaScript, CSS, SQL, REST APIs, Python",Hybrid,2026-03-01,197
+125,Bank of Ireland,Junior Software Developer,Galway,32658,3,"Git, REST APIs, HTML, Python",Hybrid,2026-02-22,150
+126,Mastercard Dublin,Frontend Developer,Meath,47667,5,"HTML, CSS, React, REST APIs",No,2025-12-31,200
+127,Salesforce Dublin,Backend Developer,Meath,62283,6,"Java, AWS, REST APIs, Git, Docker, Python",Yes,2026-01-23,269
+128,IBM Ireland,Data Analyst,Waterford,47340,2,"Power BI, DAX, Tableau",Yes,2026-04-19,235
+129,Google Ireland,Junior BI Developer,Cork,30436,2,"Power BI, Excel, DAX, ETL, SQL, Data Modelling",Yes,2026-03-30,176
+130,LinkedIn Dublin,Junior Software Developer,Remote,32254,3,"CSS, SQL, HTML",Hybrid,2026-04-21,7
+131,Bank of Ireland,Data Analyst,Dublin,38622,4,"Tableau, Data Modelling, Python, Excel, DAX",Yes,2026-03-14,29
+132,Bank of Ireland,Software Developer,Waterford,58756,3,"JavaScript, Python, Git, Docker, SQL, Java",No,2025-12-30,224
+133,Amazon AWS Ireland,Junior Data Analyst,Waterford,33780,0,"Pivot Tables, Excel, Data Cleaning, SQL",No,2026-02-23,245
+134,Microsoft Ireland,Junior Data Analyst,Cork,34338,2,"Tableau, Data Cleaning, SQL, Power BI, Pivot Tables",Yes,2026-03-26,27
+135,Accenture Ireland,Junior BI Developer,Meath,38945,0,"ETL, SQL, Excel, DAX, Data Modelling",Hybrid,2026-04-10,239
+136,Wayfair Ireland,Junior Data Analyst,Cork,32807,3,"SQL, Pivot Tables, Excel, Statistics",Hybrid,2026-03-08,247
+137,Salesforce Dublin,Business Analyst,Cork,36199,5,"Power BI, Visio, Excel, Stakeholder Management",No,2026-04-25,230
+138,Amazon AWS Ireland,Data Engineer,Waterford,61109,5,"AWS, Airflow, Docker, Spark",Yes,2026-03-19,225
+139,Mastercard Dublin,Full Stack Developer,Cork,53913,6,"Node.js, JavaScript, Docker, REST APIs, SQL",Hybrid,2026-03-09,223
+140,Amazon AWS Ireland,Junior Software Developer,Meath,41301,3,"REST APIs, HTML, Python, Git, SQL, JavaScript",No,2026-05-12,267
+141,Salesforce Dublin,Junior Software Developer,Dublin,30510,2,"Agile, Python, JavaScript, SQL",No,2025-12-12,295
+142,Accenture Ireland,Junior Data Analyst,Dublin,37913,2,"Statistics, Power BI, Pivot Tables, Python",No,2025-12-31,165
+143,Oracle Ireland,Business Analyst,Limerick,43179,6,"Excel, Stakeholder Management, SQL",Yes,2026-01-14,139
+144,Amazon AWS Ireland,Business Analyst,Dublin,49623,5,"JIRA, Power BI, Agile, SQL",Yes,2026-04-22,232
+145,Deloitte Ireland,Data Analyst,Dublin,48472,4,"Python, Excel, Data Modelling, Power BI, ETL",Hybrid,2025-11-28,119
+146,Zendesk Dublin,Data Analyst,Cork,44585,4,"Tableau, Data Modelling, DAX, SQL",No,2026-01-05,287
+147,Wayfair Ireland,Junior Software Developer,Remote,40026,3,"JavaScript, Git, HTML",No,2026-01-24,299
+148,Zendesk Dublin,Data Analyst,Dublin,42106,3,"Python, Tableau, Data Modelling, Excel, Power BI",Yes,2026-01-05,226
+149,Workday Ireland,Backend Developer,Dublin,46815,3,"REST APIs, Java, SQL",No,2026-04-15,270
+150,Intercom,Business Analyst,Meath,37584,6,"SQL, Stakeholder Management, JIRA, Power BI, Excel",Yes,2026-03-10,262
+151,Meta Dublin,Junior Software Developer,Cork,39696,0,"Git, REST APIs, CSS, SQL",Yes,2026-01-02,28
+152,Indeed Dublin,Full Stack Developer,Limerick,56672,4,"REST APIs, Git, SQL, JavaScript",Hybrid,2025-12-17,159
+153,Mastercard Dublin,Frontend Developer,Galway,48024,3,"HTML, CSS, JavaScript, TypeScript, Git, React",No,2026-01-23,78
+154,Microsoft Ireland,Junior BI Developer,Waterford,41769,2,"ETL, DAX, Excel, Power BI, SQL",Yes,2026-01-03,243
+155,Bank of Ireland,Data Analyst,Kildare,46764,3,"Tableau, Python, SQL, ETL, Power BI, Data Modelling",No,2026-02-08,300
+156,Google Ireland,Junior BI Developer,Cork,33110,0,"Excel, Data Modelling, ETL, SQL",No,2026-01-19,263
+157,Intercom,Frontend Developer,Cork,47888,5,"TypeScript, HTML, JavaScript, REST APIs",No,2026-01-20,279
+158,Meta Dublin,Junior Data Analyst,Dublin,29761,1,"Power BI, Statistics, Data Cleaning, Pivot Tables, Python, Excel",No,2026-02-13,288
+159,Oracle Ireland,Business Analyst,Dublin,37409,4,"JIRA, Agile, Visio, Power BI, Stakeholder Management, Excel",No,2026-05-02,290
+160,Meta Dublin,Junior BI Developer,Dublin,32363,1,"Data Modelling, ETL, Excel, DAX",Hybrid,2026-05-15,175
+161,Intercom,Frontend Developer,Dublin,57017,4,"React, TypeScript, Git, REST APIs, CSS, HTML",Hybrid,2026-02-15,177
+162,Microsoft Ireland,Backend Developer,Cork,61702,5,"Git, REST APIs, SQL, Docker, Python, Java",Hybrid,2025-12-05,162
+163,LinkedIn Dublin,Junior Data Analyst,Dublin,37779,1,"Tableau, Data Cleaning, Statistics, Pivot Tables, Excel, Power BI",Hybrid,2025-12-28,199
+164,Mastercard Dublin,Junior Software Developer,Dublin,41153,2,"Python, CSS, REST APIs, Agile",No,2026-05-22,82
+165,Accenture Ireland,Data Engineer,Remote,72626,6,"AWS, ETL, Airflow, Docker",Yes,2026-05-11,292
+166,Stripe Ireland,Junior BI Developer,Waterford,40849,3,"Data Modelling, Excel, DAX, Power BI, SQL, ETL",Yes,2026-02-25,131
+167,Workday Ireland,Business Analyst,Remote,53287,5,"SQL, Power BI, Stakeholder Management, Visio, JIRA",No,2026-01-21,291
+168,Salesforce Dublin,Business Analyst,Galway,44430,3,"JIRA, Stakeholder Management, Visio",No,2026-02-14,26
+169,Stripe Ireland,Business Analyst,Dublin,37589,6,"Agile, Stakeholder Management, Power BI, Visio, Excel",Hybrid,2026-01-09,144
+170,Bank of Ireland,Junior Software Developer,Dublin,31789,0,"HTML, Python, REST APIs, CSS",Yes,2025-12-14,216
+171,LinkedIn Dublin,Junior BI Developer,Meath,41753,1,"Power BI, SQL, ETL, DAX, Excel, Data Modelling",No,2026-01-25,169
+172,Deloitte Ireland,Business Analyst,Waterford,36938,5,"Stakeholder Management, JIRA, SQL",Yes,2026-05-17,23
+173,Intercom,Data Engineer,Cork,66232,2,"Airflow, Spark, Python, ETL",No,2026-01-01,150
+174,Mastercard Dublin,Frontend Developer,Cork,61014,4,"React, TypeScript, CSS, HTML, JavaScript, Git",Hybrid,2026-04-15,100
+175,Amazon AWS Ireland,Junior Data Analyst,Waterford,33523,3,"Python, Excel, Tableau, Statistics, Data Cleaning",Hybrid,2026-03-04,53
+176,Workday Ireland,Junior Software Developer,Limerick,32303,2,"REST APIs, JavaScript, Python, Git, HTML, Agile",Hybrid,2026-03-19,298
+177,Oracle Ireland,Junior Data Analyst,Cork,32285,2,"Python, SQL, Data Cleaning, Pivot Tables, Statistics",Hybrid,2026-04-16,65
+178,Salesforce Dublin,Business Analyst,Limerick,47043,5,"SQL, Visio, Agile, Stakeholder Management",Hybrid,2025-12-22,286
+179,Wayfair Ireland,Frontend Developer,Waterford,57613,4,"REST APIs, React, TypeScript, JavaScript",Yes,2026-02-01,293
+180,AIB,Data Analyst,Limerick,40023,6,"Power BI, Python, DAX, Excel",No,2026-04-27,51
+181,Zendesk Dublin,Backend Developer,Galway,59597,2,"Docker, Java, REST APIs",Hybrid,2026-01-30,241
+182,Amazon AWS Ireland,Business Analyst,Cork,35713,6,"Power BI, Excel, SQL, Stakeholder Management, Agile, JIRA",Yes,2025-11-28,40
+183,Oracle Ireland,Frontend Developer,Galway,41039,5,"CSS, React, Git, REST APIs, TypeScript",Yes,2026-02-01,281
+184,Google Ireland,Junior Software Developer,Remote,40707,0,"JavaScript, Agile, CSS, HTML, SQL",No,2026-03-30,242
+185,Microsoft Ireland,Backend Developer,Cork,58897,2,"AWS, Java, Git, Docker, REST APIs, Python",Hybrid,2026-04-08,219
+186,Meta Dublin,Full Stack Developer,Limerick,48512,3,"React, JavaScript, Docker, Git",Hybrid,2025-12-24,27
+187,Bank of Ireland,Data Engineer,Waterford,64383,6,"ETL, SQL, Python, Airflow",No,2026-03-13,300
+188,Meta Dublin,Full Stack Developer,Cork,70037,6,"React, Node.js, REST APIs, Git, SQL",Hybrid,2026-03-17,94
+189,HubSpot Dublin,Data Engineer,Galway,68214,5,"Python, Spark, AWS, Airflow, ETL, SQL",Yes,2026-04-18,280
+190,IBM Ireland,Frontend Developer,Dublin,47896,5,"HTML, Git, React, CSS",Hybrid,2026-01-03,276
+191,Amazon AWS Ireland,Junior Software Developer,Limerick,36363,1,"CSS, JavaScript, Git, Python",Yes,2026-02-21,142
+192,Indeed Dublin,Data Engineer,Kildare,72074,3,"Docker, Python, SQL",No,2025-12-06,111
+193,Bank of Ireland,Junior BI Developer,Remote,34967,1,"SQL, ETL, Power BI",No,2026-01-24,127
+194,Wayfair Ireland,Backend Developer,Cork,55538,5,"Docker, AWS, REST APIs, SQL, Java",No,2026-02-23,55
+195,Accenture Ireland,Frontend Developer,Kildare,50493,2,"HTML, REST APIs, CSS, JavaScript",No,2026-03-31,288
+196,LinkedIn Dublin,Full Stack Developer,Kildare,66977,6,"Node.js, React, Docker, REST APIs, JavaScript, Git",Hybrid,2026-03-25,177
+197,Meta Dublin,Business Analyst,Dublin,51011,6,"Agile, SQL, Power BI, Stakeholder Management, Excel, Visio",Yes,2026-01-08,43
+198,AIB,Junior Data Analyst,Dublin,28104,3,"Power BI, Pivot Tables, Data Cleaning, Excel, SQL, Statistics",No,2026-05-24,35
+199,Wayfair Ireland,Full Stack Developer,Dublin,68897,4,"Docker, SQL, JavaScript, Git, Node.js, React",Hybrid,2026-05-22,151
+200,Wayfair Ireland,Junior Data Analyst,Dublin,36228,2,"Power BI, SQL, Pivot Tables, Tableau, Excel, Data Cleaning",No,2025-12-19,141
+201,Amazon AWS Ireland,Data Engineer,Dublin,52589,2,"AWS, Docker, ETL, SQL, Spark",Yes,2026-03-11,212
+202,Workday Ireland,Data Engineer,Galway,62359,6,"Python, Airflow, Docker, SQL, ETL, AWS",Yes,2025-12-12,275
+203,Indeed Dublin,Junior Data Analyst,Meath,31764,0,"Statistics, Power BI, SQL, Data Cleaning",Yes,2026-03-16,166
+204,Zendesk Dublin,Junior Data Analyst,Kildare,31394,3,"Pivot Tables, SQL, Power BI, Excel",Hybrid,2026-03-26,281
+205,Bank of Ireland,Junior BI Developer,Dublin,36288,0,"ETL, Power BI, DAX, Data Modelling",No,2026-02-04,208
+206,Zendesk Dublin,Junior BI Developer,Galway,30485,3,"Excel, ETL, SQL, Data Modelling, DAX",Yes,2026-04-09,156
+207,Accenture Ireland,Software Developer,Galway,68367,5,"JavaScript, Java, CI/CD",No,2025-12-15,189
+208,Accenture Ireland,Data Analyst,Cork,40998,2,"Excel, Tableau, Power BI",Yes,2026-04-30,225
+209,Workday Ireland,Frontend Developer,Kildare,58251,5,"JavaScript, REST APIs, Git, HTML, CSS, TypeScript",Yes,2025-12-24,154
+210,Deloitte Ireland,Data Engineer,Kildare,62707,5,"Airflow, ETL, SQL",Yes,2026-01-13,76
+211,HubSpot Dublin,Business Analyst,Cork,44867,5,"Agile, SQL, Excel, Stakeholder Management, Visio",Yes,2026-02-08,189
+212,Oracle Ireland,Business Analyst,Cork,43080,4,"JIRA, Visio, SQL, Agile, Excel, Power BI",Hybrid,2026-05-25,199
+213,AIB,Junior BI Developer,Kildare,37212,3,"Excel, Data Modelling, SQL, ETL, DAX",No,2025-11-30,95
+214,Oracle Ireland,Data Engineer,Galway,60457,4,"Airflow, Docker, AWS, SQL, ETL",Yes,2026-03-16,293
+215,Amazon AWS Ireland,Software Developer,Limerick,64406,5,"Python, REST APIs, Git, JavaScript",Hybrid,2026-03-13,260
+216,Mastercard Dublin,Junior Software Developer,Galway,40376,3,"HTML, Git, REST APIs, JavaScript, Agile",Hybrid,2026-05-08,210
+217,Salesforce Dublin,Backend Developer,Meath,61600,3,"REST APIs, Python, SQL, Git, Docker, AWS",Hybrid,2025-12-07,27
+218,Wayfair Ireland,Full Stack Developer,Cork,69136,6,"REST APIs, Node.js, SQL, JavaScript, Git, Docker",Hybrid,2026-03-31,299
+219,LinkedIn Dublin,Software Developer,Cork,59607,2,"SQL, Git, REST APIs, Docker, JavaScript",No,2026-05-20,217
+220,LinkedIn Dublin,Data Analyst,Dublin,41803,4,"ETL, Power BI, Data Modelling, Tableau",No,2026-01-13,54
+221,Microsoft Ireland,Frontend Developer,Cork,54825,3,"JavaScript, HTML, REST APIs, TypeScript, CSS",Hybrid,2025-12-12,129
+222,Deloitte Ireland,Backend Developer,Dublin,50716,3,"SQL, REST APIs, Docker, Git",Hybrid,2026-02-12,226
+223,AIB,Data Engineer,Dublin,50956,4,"AWS, ETL, Docker, Airflow",Hybrid,2026-04-02,37
+224,LinkedIn Dublin,Full Stack Developer,Dublin,51334,6,"Node.js, REST APIs, React, SQL",Hybrid,2026-03-20,165
+225,Intercom,Full Stack Developer,Meath,60734,6,"Git, JavaScript, Node.js, REST APIs, React, Docker",Yes,2026-03-11,73
+226,Wayfair Ireland,Junior BI Developer,Remote,31931,3,"DAX, Power BI, SQL, Excel",No,2026-04-20,75
+227,Accenture Ireland,Full Stack Developer,Limerick,60573,3,"React, SQL, Git, REST APIs, Node.js, JavaScript",No,2026-03-14,235
+228,LinkedIn Dublin,Full Stack Developer,Waterford,49756,5,"JavaScript, SQL, React, Git, Docker",Hybrid,2026-01-17,256
+229,Bank of Ireland,Data Engineer,Dublin,73269,6,"AWS, SQL, Python, ETL, Docker, Airflow",No,2026-03-17,91
+230,Mastercard Dublin,Frontend Developer,Waterford,58535,6,"TypeScript, REST APIs, JavaScript, Git, React, HTML",Yes,2026-05-16,222
+231,Bank of Ireland,Data Analyst,Limerick,46111,3,"SQL, Tableau, Power BI, ETL, DAX",Hybrid,2026-04-26,184
+232,Indeed Dublin,Full Stack Developer,Kildare,68734,4,"React, Git, REST APIs, Docker, JavaScript, Node.js",Hybrid,2026-02-26,280
+233,Meta Dublin,Junior Software Developer,Dublin,35302,2,"CSS, Agile, Git, SQL, Python",Hybrid,2026-02-10,69
+234,Zendesk Dublin,Junior Software Developer,Limerick,34090,2,"REST APIs, SQL, JavaScript, HTML",Hybrid,2026-04-20,217
+235,Salesforce Dublin,Data Engineer,Waterford,64810,5,"Airflow, Python, AWS",No,2026-03-16,172
+236,Oracle Ireland,Full Stack Developer,Dublin,48081,3,"Docker, SQL, Node.js",No,2026-01-10,113
+237,Meta Dublin,Frontend Developer,Limerick,48799,2,"REST APIs, HTML, Git, React, TypeScript",Yes,2026-02-28,240
+238,Accenture Ireland,Junior Data Analyst,Dublin,30035,2,"Statistics, Python, SQL, Pivot Tables",Yes,2025-12-01,145
+239,HubSpot Dublin,Data Analyst,Galway,49810,3,"Python, Power BI, ETL, DAX, SQL",No,2025-12-17,51
+240,Mastercard Dublin,Data Analyst,Dublin,38035,2,"DAX, SQL, Python, Excel",Yes,2026-01-14,180
+241,Microsoft Ireland,Data Analyst,Dublin,51838,4,"DAX, SQL, Python, Tableau",No,2026-04-30,158
+242,Deloitte Ireland,Junior Software Developer,Dublin,36270,3,"Git, Python, CSS, REST APIs",No,2025-12-21,114
+243,Salesforce Dublin,Junior Software Developer,Remote,36745,3,"HTML, Python, SQL, JavaScript, REST APIs, Git",No,2026-02-17,76
+244,HubSpot Dublin,Software Developer,Kildare,54075,2,"Git, Docker, SQL",Hybrid,2025-12-22,159
+245,Oracle Ireland,Software Developer,Dublin,61965,2,"SQL, Java, REST APIs, Python",Yes,2026-01-20,260
+246,IBM Ireland,Full Stack Developer,Galway,50326,4,"Node.js, REST APIs, React",Hybrid,2026-01-01,93
+247,Meta Dublin,Frontend Developer,Cork,42391,2,"TypeScript, JavaScript, Git",No,2026-04-01,264
+248,HubSpot Dublin,Business Analyst,Cork,51418,2,"Agile, Stakeholder Management, Visio, Excel, Power BI, JIRA",Hybrid,2026-05-05,109
+249,Bank of Ireland,Junior Software Developer,Remote,38788,0,"SQL, CSS, REST APIs, Python, Git",Yes,2026-02-04,49
+250,Accenture Ireland,Data Engineer,Dublin,53800,2,"ETL, Docker, Python, Spark, AWS, Airflow",Yes,2026-05-23,259
+251,Google Ireland,Junior BI Developer,Remote,38568,2,"SQL, DAX, ETL, Data Modelling, Excel",No,2026-04-26,144
+252,Meta Dublin,Backend Developer,Waterford,47092,5,"Git, REST APIs, Python, Docker, Java",Hybrid,2026-02-23,90
+253,Bank of Ireland,Junior BI Developer,Dublin,32577,0,"Power BI, Data Modelling, ETL, Excel, DAX",No,2026-05-23,191
+254,Bank of Ireland,Data Engineer,Dublin,54917,5,"Docker, Python, ETL, AWS",Hybrid,2026-03-05,168
+255,Oracle Ireland,Business Analyst,Waterford,37552,2,"Excel, JIRA, Visio, SQL, Stakeholder Management",No,2026-05-15,149
+256,HubSpot Dublin,Business Analyst,Cork,45724,6,"JIRA, Agile, Excel",No,2026-04-05,129
+257,Bank of Ireland,Frontend Developer,Galway,52067,6,"REST APIs, React, TypeScript, Git, JavaScript, HTML",No,2026-05-20,9
+258,Accenture Ireland,Junior BI Developer,Limerick,30023,2,"ETL, DAX, Power BI, Excel, Data Modelling, SQL",Yes,2026-05-11,27
+259,Oracle Ireland,Software Developer,Dublin,62031,2,"REST APIs, Git, CI/CD, Python, Docker, Java",Hybrid,2025-12-14,295
+260,Workday Ireland,Junior Data Analyst,Galway,35126,2,"Python, Power BI, Pivot Tables, Data Cleaning",No,2025-11-28,144
+261,Deloitte Ireland,Software Developer,Dublin,47447,5,"Java, SQL, Docker, Python",No,2026-04-29,165
+262,Amazon AWS Ireland,Data Engineer,Cork,53956,3,"Docker, SQL, AWS, Spark, Airflow",Hybrid,2026-04-26,160
+263,Salesforce Dublin,Full Stack Developer,Remote,49321,5,"REST APIs, Node.js, React, JavaScript",Hybrid,2026-03-24,30
+264,Microsoft Ireland,Business Analyst,Dublin,43525,3,"Excel, Agile, Stakeholder Management, SQL",Yes,2026-01-28,11
+265,Amazon AWS Ireland,Junior Data Analyst,Meath,31641,2,"Python, Pivot Tables, Statistics, Power BI",Yes,2025-12-16,16
+266,Zendesk Dublin,Data Analyst,Dublin,44479,5,"Power BI, SQL, DAX, Data Modelling, Excel, Python",Hybrid,2026-04-13,207
+267,Mastercard Dublin,Frontend Developer,Cork,40966,3,"Git, CSS, React, HTML, JavaScript, REST APIs",Yes,2026-03-16,130
+268,AIB,Business Analyst,Dublin,51347,6,"JIRA, Agile, Excel, Visio, SQL, Power BI",Yes,2026-02-08,283
+269,Deloitte Ireland,Junior Data Analyst,Galway,34266,0,"Statistics, Tableau, Python, Power BI, Pivot Tables",No,2026-03-18,117
+270,Deloitte Ireland,Junior Data Analyst,Kildare,32602,0,"Statistics, Tableau, Power BI",Yes,2026-03-28,128
+271,Deloitte Ireland,Business Analyst,Galway,52487,3,"Visio, SQL, JIRA",Yes,2026-02-25,167
+272,LinkedIn Dublin,Junior BI Developer,Kildare,39692,2,"ETL, DAX, SQL",Yes,2026-04-08,256
+273,LinkedIn Dublin,Junior Data Analyst,Dublin,29478,0,"Python, Tableau, Excel",No,2026-01-12,108
+274,Microsoft Ireland,Junior Software Developer,Kildare,35582,2,"REST APIs, Python, SQL, JavaScript",Yes,2026-04-20,196
+275,IBM Ireland,Data Engineer,Dublin,69202,5,"Spark, Docker, Airflow",Hybrid,2026-04-16,167
+276,HubSpot Dublin,Junior Software Developer,Cork,41586,1,"HTML, REST APIs, CSS, JavaScript, Agile",Yes,2025-12-01,5
+277,Zendesk Dublin,Full Stack Developer,Kildare,60831,2,"React, Git, Node.js",No,2026-03-31,77
+278,Workday Ireland,Junior BI Developer,Dublin,31274,3,"DAX, ETL, SQL, Data Modelling",Yes,2025-12-06,140
+279,Meta Dublin,Software Developer,Remote,53176,5,"REST APIs, Java, Python",No,2026-05-26,219
+280,Bank of Ireland,Junior Software Developer,Kildare,36783,1,"SQL, Git, CSS, HTML, Python, JavaScript",No,2025-12-11,42
+281,Deloitte Ireland,Junior Data Analyst,Dublin,32831,3,"Data Cleaning, Power BI, SQL",Yes,2026-02-28,43
+282,Intercom,Backend Developer,Meath,48050,5,"REST APIs, AWS, Docker, Python, Java",Yes,2026-04-14,32
+283,Stripe Ireland,Data Analyst,Remote,48849,4,"Tableau, DAX, ETL, Excel",No,2026-01-08,126
+284,Intercom,Data Analyst,Dublin,39626,5,"DAX, Python, SQL, Power BI, ETL, Data Modelling",Yes,2026-03-12,54
+285,LinkedIn Dublin,Junior Data Analyst,Cork,31390,3,"Tableau, SQL, Python, Pivot Tables",Hybrid,2026-02-14,140
+286,Stripe Ireland,Data Analyst,Limerick,50698,5,"ETL, Tableau, Power BI, Python",No,2026-05-15,139
+287,Amazon AWS Ireland,Software Developer,Meath,53800,4,"Java, SQL, REST APIs",Hybrid,2026-05-02,216
+288,LinkedIn Dublin,Full Stack Developer,Galway,55455,6,"REST APIs, SQL, Git",Yes,2026-01-09,248
+289,AIB,Business Analyst,Dublin,37587,3,"Visio, Stakeholder Management, Excel, SQL, JIRA, Agile",Yes,2026-04-14,26
+290,Indeed Dublin,Data Engineer,Dublin,52567,5,"SQL, Airflow, Docker, Spark, ETL, Python",Hybrid,2026-02-16,171
+291,Zendesk Dublin,Business Analyst,Dublin,52029,6,"Visio, Excel, JIRA, Agile, Stakeholder Management, SQL",Hybrid,2026-04-19,56
+292,LinkedIn Dublin,Data Analyst,Kildare,41309,2,"ETL, Tableau, Power BI, Data Modelling, Excel",Yes,2025-12-22,146
+293,Google Ireland,Data Engineer,Cork,54713,4,"Python, AWS, Spark, SQL, Docker, Airflow",No,2026-02-20,164
+294,Workday Ireland,Business Analyst,Cork,51109,4,"Visio, SQL, Stakeholder Management",Hybrid,2026-02-02,218
+295,Wayfair Ireland,Full Stack Developer,Galway,69153,4,"React, SQL, REST APIs",Yes,2026-01-22,268
+296,AIB,Junior Software Developer,Dublin,31075,0,"SQL, JavaScript, CSS, REST APIs, Python",Yes,2026-04-07,21
+297,Microsoft Ireland,Frontend Developer,Waterford,41656,2,"Git, React, HTML, TypeScript, REST APIs",Yes,2026-02-14,195
+298,Amazon AWS Ireland,Frontend Developer,Cork,59465,4,"React, CSS, TypeScript, HTML, REST APIs, JavaScript",Yes,2025-12-01,202
+299,IBM Ireland,Junior Data Analyst,Cork,30669,0,"Python, Data Cleaning, Excel, Pivot Tables",Hybrid,2025-12-11,9
+300,Stripe Ireland,Frontend Developer,Kildare,44335,5,"TypeScript, JavaScript, React, HTML",No,2026-03-09,183
+301,Google Ireland,Frontend Developer,Kildare,48257,6,"CSS, HTML, TypeScript, REST APIs",Hybrid,2026-04-30,196
+302,Workday Ireland,Backend Developer,Cork,66212,4,"SQL, Git, Python, Docker, REST APIs",No,2026-03-17,157
+303,Accenture Ireland,Software Developer,Meath,49912,2,"Python, SQL, Docker, Git",Hybrid,2026-03-06,259
+304,LinkedIn Dublin,Business Analyst,Meath,43500,4,"Agile, Visio, Excel, SQL, Stakeholder Management, JIRA",Hybrid,2026-01-10,158
+305,Indeed Dublin,Junior Software Developer,Remote,40774,1,"CSS, Python, HTML, JavaScript",Hybrid,2026-03-21,176
+306,Zendesk Dublin,Data Analyst,Cork,45282,4,"Tableau, ETL, Power BI, DAX, Data Modelling",No,2026-03-21,65
+307,Oracle Ireland,Frontend Developer,Dublin,41758,6,"CSS, React, TypeScript",No,2025-12-03,216
+308,Workday Ireland,Junior Data Analyst,Limerick,30470,1,"Python, Power BI, Statistics, Tableau",Yes,2026-04-20,254
+309,Deloitte Ireland,Junior BI Developer,Cork,40338,1,"DAX, Power BI, Data Modelling, SQL",No,2026-04-03,50
+310,AIB,Junior Software Developer,Dublin,40067,2,"SQL, HTML, Agile, REST APIs, CSS, Python",Yes,2026-01-10,169
+311,Salesforce Dublin,Backend Developer,Dublin,51244,4,"Git, Python, Java",Yes,2025-11-30,57
+312,Intercom,Data Engineer,Limerick,66493,6,"SQL, Python, Airflow, Spark, Docker",No,2026-01-13,227
+313,Accenture Ireland,Junior Software Developer,Dublin,35615,1,"REST APIs, SQL, JavaScript, Agile, HTML, Python",Hybrid,2026-03-30,16
+314,Indeed Dublin,Full Stack Developer,Meath,64535,6,"JavaScript, Node.js, REST APIs, SQL",Yes,2026-03-22,29
+315,Indeed Dublin,Data Analyst,Galway,38646,4,"Python, Tableau, Data Modelling",No,2026-04-25,83
+316,Wayfair Ireland,Software Developer,Dublin,67780,4,"Docker, Git, REST APIs",Hybrid,2025-12-08,75
+317,Intercom,Data Engineer,Limerick,53437,3,"Spark, Python, Airflow",No,2026-04-06,272
+318,Workday Ireland,Software Developer,Remote,56728,3,"Docker, JavaScript, Python, CI/CD, Git, REST APIs",Yes,2026-01-23,11
+319,Mastercard Dublin,Data Analyst,Meath,41618,4,"Power BI, SQL, Excel, Data Modelling, ETL, Python",No,2026-03-28,242
+320,IBM Ireland,Junior Data Analyst,Meath,29635,0,"SQL, Pivot Tables, Power BI, Data Cleaning",Yes,2026-03-07,28
+321,Salesforce Dublin,Junior Data Analyst,Cork,30267,2,"Data Cleaning, Power BI, Python, Tableau",Yes,2026-05-03,63
+322,Meta Dublin,Data Engineer,Dublin,63115,3,"Spark, AWS, Airflow, ETL, Docker, Python",Yes,2026-04-23,218
+323,LinkedIn Dublin,Full Stack Developer,Meath,63816,5,"React, Git, SQL, Node.js, Docker, JavaScript",Yes,2026-04-23,215
+324,Wayfair Ireland,Frontend Developer,Dublin,41506,6,"HTML, Git, REST APIs",Hybrid,2025-12-04,294
+325,Oracle Ireland,Software Developer,Cork,66949,3,"JavaScript, Git, REST APIs, CI/CD, SQL",Hybrid,2025-12-08,32
+326,Stripe Ireland,Junior Data Analyst,Dublin,30571,0,"Statistics, Pivot Tables, Excel, SQL, Python, Data Cleaning",Hybrid,2026-03-03,119
+327,Mastercard Dublin,Backend Developer,Dublin,66080,4,"Docker, Java, Python, AWS, Git, SQL",Yes,2026-01-19,259
+328,HubSpot Dublin,Junior Data Analyst,Kildare,29681,1,"Pivot Tables, SQL, Tableau, Data Cleaning, Statistics, Python",Hybrid,2025-12-19,238
+329,Intercom,Junior BI Developer,Waterford,35953,3,"SQL, Excel, DAX",Hybrid,2025-12-19,191
+330,Salesforce Dublin,Frontend Developer,Dublin,43736,4,"REST APIs, Git, React",Hybrid,2026-02-28,272
+331,Microsoft Ireland,Junior BI Developer,Dublin,41503,2,"Power BI, SQL, Excel",Hybrid,2026-02-11,105
+332,Zendesk Dublin,Software Developer,Dublin,48956,2,"Git, CI/CD, JavaScript, Java, Python, REST APIs",No,2025-12-15,239
+333,Zendesk Dublin,Full Stack Developer,Waterford,64521,5,"SQL, JavaScript, Git, Docker",Hybrid,2026-02-05,95
+334,IBM Ireland,Full Stack Developer,Waterford,53690,6,"JavaScript, SQL, Git, Node.js",Hybrid,2026-02-17,132
+335,Wayfair Ireland,Business Analyst,Kildare,48037,4,"Power BI, Agile, SQL, JIRA, Stakeholder Management",Hybrid,2025-11-28,285
+336,Accenture Ireland,Junior BI Developer,Cork,41663,1,"SQL, ETL, DAX, Excel",Hybrid,2025-12-05,282
+337,IBM Ireland,Junior BI Developer,Kildare,41638,2,"DAX, Data Modelling, Excel",No,2025-12-31,11
+338,AIB,Backend Developer,Meath,48488,4,"Docker, Java, Python",Yes,2026-05-12,151
+339,Salesforce Dublin,Business Analyst,Waterford,39798,5,"Stakeholder Management, Power BI, SQL",Yes,2026-05-18,292
+340,Workday Ireland,Software Developer,Galway,69327,6,"Git, Docker, REST APIs, Java, Python, JavaScript",Yes,2026-02-09,11
+341,Deloitte Ireland,Business Analyst,Cork,41654,2,"Visio, SQL, Power BI, Stakeholder Management, JIRA, Excel",Yes,2026-02-01,93
+342,Google Ireland,Backend Developer,Kildare,48910,4,"Python, Docker, SQL, REST APIs, AWS, Git",No,2026-03-22,84
+343,Indeed Dublin,Junior Data Analyst,Limerick,30518,2,"SQL, Pivot Tables, Data Cleaning, Tableau, Power BI",Yes,2025-12-31,167
+344,Indeed Dublin,Backend Developer,Galway,52207,5,"REST APIs, Python, AWS, Java",Yes,2026-01-07,183
+345,Google Ireland,Software Developer,Waterford,51991,2,"REST APIs, Java, SQL, JavaScript, Git",Hybrid,2025-12-11,182
+346,Stripe Ireland,Frontend Developer,Dublin,47875,6,"JavaScript, Git, HTML, CSS",Hybrid,2026-02-17,149
+347,Amazon AWS Ireland,Junior Data Analyst,Cork,36468,0,"Statistics, Python, SQL, Power BI, Excel",Yes,2026-01-15,280
+348,Microsoft Ireland,Backend Developer,Meath,45240,3,"Java, Git, AWS",Hybrid,2026-02-07,227
+349,Amazon AWS Ireland,Data Analyst,Dublin,43038,2,"DAX, ETL, Power BI",Yes,2026-05-04,133
+350,IBM Ireland,Backend Developer,Meath,47308,4,"SQL, Docker, Git, REST APIs",Yes,2026-02-12,204
+351,Microsoft Ireland,Data Analyst,Cork,38193,4,"SQL, ETL, DAX",Hybrid,2026-01-18,159
+352,Deloitte Ireland,Full Stack Developer,Dublin,50834,6,"REST APIs, SQL, Docker, Git, Node.js",Yes,2026-01-25,74
+353,Accenture Ireland,Data Engineer,Waterford,67882,2,"Airflow, SQL, Spark, ETL, Python",Yes,2026-01-04,7
+354,Wayfair Ireland,Full Stack Developer,Dublin,67551,3,"Git, REST APIs, JavaScript, Node.js, Docker, React",Yes,2026-02-10,99
+355,Indeed Dublin,Software Developer,Waterford,65214,2,"Git, Python, JavaScript, Docker, SQL",No,2026-01-28,39
+356,Bank of Ireland,Business Analyst,Cork,38217,2,"Stakeholder Management, JIRA, Agile, Power BI",No,2026-04-24,40
+357,Workday Ireland,Software Developer,Kildare,55413,5,"CI/CD, Java, Docker, SQL, JavaScript, REST APIs",Yes,2026-02-22,7
+358,Workday Ireland,Junior BI Developer,Dublin,34033,3,"ETL, Excel, DAX, SQL",No,2025-12-04,233
+359,AIB,Junior BI Developer,Dublin,35004,2,"Data Modelling, Power BI, SQL, DAX, ETL, Excel",Hybrid,2026-01-09,44
+360,Indeed Dublin,Data Analyst,Dublin,38610,4,"Data Modelling, DAX, Excel",Hybrid,2026-05-17,281
+361,Wayfair Ireland,Frontend Developer,Dublin,61427,6,"HTML, CSS, React, REST APIs",Yes,2026-01-28,208
+362,Mastercard Dublin,Junior BI Developer,Waterford,38227,1,"ETL, SQL, Data Modelling",Yes,2026-04-21,294
+363,LinkedIn Dublin,Full Stack Developer,Dublin,69607,3,"Docker, REST APIs, SQL, Node.js",Yes,2026-03-31,140
+364,Mastercard Dublin,Junior BI Developer,Galway,33834,0,"ETL, SQL, DAX",Yes,2026-01-26,170
+365,Amazon AWS Ireland,Data Analyst,Kildare,46961,6,"Power BI, Tableau, ETL, Data Modelling, DAX",No,2025-12-10,197
+366,Accenture Ireland,Software Developer,Dublin,61920,5,"REST APIs, SQL, Java, Git, Docker, CI/CD",Yes,2026-01-18,122
+367,Bank of Ireland,Data Analyst,Kildare,54860,5,"Tableau, Python, Data Modelling, ETL, Power BI",No,2026-04-26,63
+368,Zendesk Dublin,Frontend Developer,Dublin,55689,6,"React, TypeScript, REST APIs, CSS, JavaScript, HTML",Yes,2026-04-24,73
+369,Intercom,Backend Developer,Waterford,46284,6,"Python, Java, SQL, Git",Hybrid,2026-02-12,14
+370,IBM Ireland,Business Analyst,Dublin,37809,6,"Agile, JIRA, Visio, Stakeholder Management",Yes,2026-03-31,98
+371,Bank of Ireland,Full Stack Developer,Kildare,69615,5,"React, Docker, Node.js, SQL, Git",No,2026-05-09,72
+372,LinkedIn Dublin,Data Analyst,Dublin,38542,6,"Data Modelling, DAX, Python, Excel",Hybrid,2026-04-11,24
+373,Google Ireland,Backend Developer,Kildare,61493,5,"Python, Docker, Java",Hybrid,2026-01-08,220
+374,LinkedIn Dublin,Junior BI Developer,Dublin,30711,1,"SQL, Excel, Data Modelling, ETL, Power BI, DAX",Yes,2026-03-22,150
+375,Oracle Ireland,Full Stack Developer,Waterford,65816,3,"Node.js, React, JavaScript, Git, REST APIs, SQL",Hybrid,2026-05-25,166
+376,Indeed Dublin,Data Engineer,Cork,61870,5,"SQL, AWS, ETL",Hybrid,2026-03-21,192
+377,LinkedIn Dublin,Full Stack Developer,Waterford,57029,4,"REST APIs, React, SQL, Git, JavaScript, Docker",No,2026-01-04,300
+378,Microsoft Ireland,Junior BI Developer,Remote,41558,1,"ETL, SQL, Power BI, DAX, Excel, Data Modelling",Hybrid,2026-04-15,210
+379,LinkedIn Dublin,Junior BI Developer,Dublin,39020,3,"SQL, Excel, Power BI",Yes,2026-04-19,37
+380,Wayfair Ireland,Business Analyst,Kildare,42266,4,"Excel, JIRA, Visio, Agile, SQL",Hybrid,2025-12-10,34
+381,Wayfair Ireland,Junior Software Developer,Dublin,40490,1,"Agile, Python, JavaScript, CSS, Git, SQL",Hybrid,2025-12-24,91
+382,Oracle Ireland,Junior Data Analyst,Galway,33893,3,"SQL, Excel, Statistics, Power BI",Hybrid,2026-02-25,107
+383,Zendesk Dublin,Backend Developer,Remote,45503,4,"Python, REST APIs, SQL",No,2026-01-03,146
+384,IBM Ireland,Software Developer,Cork,64869,6,"CI/CD, Git, Docker, Python",Yes,2026-04-12,291
+385,Oracle Ireland,Data Analyst,Remote,54487,6,"ETL, SQL, Excel, Power BI, DAX",No,2026-02-02,129
+386,Bank of Ireland,Junior BI Developer,Galway,37517,1,"Data Modelling, Power BI, Excel, ETL, SQL, DAX",No,2025-12-15,216
+387,Oracle Ireland,Junior BI Developer,Cork,38462,2,"ETL, DAX, SQL",Yes,2026-05-03,288
+388,AIB,Junior Software Developer,Remote,37807,3,"REST APIs, JavaScript, CSS, Git, SQL",Hybrid,2025-12-03,107
+389,Salesforce Dublin,Software Developer,Dublin,69098,3,"Docker, JavaScript, SQL, REST APIs",Yes,2025-12-19,66
+390,Workday Ireland,Data Analyst,Cork,54143,5,"SQL, Data Modelling, Tableau",Hybrid,2025-12-19,145
+391,LinkedIn Dublin,Frontend Developer,Waterford,45992,6,"CSS, React, TypeScript, Git, JavaScript",Yes,2026-02-07,262
+392,Google Ireland,Junior BI Developer,Remote,36450,1,"Excel, Power BI, ETL, SQL",No,2026-05-24,56
+393,Workday Ireland,Junior BI Developer,Limerick,35924,2,"SQL, Data Modelling, DAX, Power BI, ETL",Yes,2025-12-21,260
+394,Accenture Ireland,Data Engineer,Dublin,56898,6,"Airflow, Spark, Docker, AWS, SQL, ETL",Hybrid,2025-12-31,122
+395,LinkedIn Dublin,Data Analyst,Dublin,46845,2,"Data Modelling, DAX, Tableau, Python",Yes,2026-04-18,220
+396,Oracle Ireland,Frontend Developer,Kildare,44406,2,"REST APIs, CSS, HTML, TypeScript, Git",Hybrid,2026-05-14,88
+397,Stripe Ireland,Junior Data Analyst,Remote,31530,2,"Statistics, Pivot Tables, Data Cleaning, SQL, Python",No,2026-03-02,291
+398,Zendesk Dublin,Backend Developer,Kildare,53444,6,"Python, Docker, AWS, SQL, Git",Hybrid,2026-04-06,280
+399,Intercom,Junior Software Developer,Dublin,34663,2,"REST APIs, Agile, CSS, HTML, SQL",No,2026-02-18,79
+400,Deloitte Ireland,Junior Software Developer,Dublin,40495,2,"SQL, REST APIs, CSS, Agile, HTML",Yes,2026-05-06,165
+401,Wayfair Ireland,Junior BI Developer,Cork,40698,3,"ETL, DAX, Excel, SQL, Data Modelling",No,2025-12-27,90
+402,Oracle Ireland,Junior Software Developer,Dublin,30378,0,"HTML, REST APIs, Git, Python",Yes,2026-04-14,37
+403,Stripe Ireland,Frontend Developer,Dublin,57971,6,"JavaScript, CSS, TypeScript",Yes,2026-04-30,48
+404,Accenture Ireland,Data Engineer,Meath,60137,6,"SQL, Airflow, Spark, AWS",Yes,2026-04-24,19
+405,Indeed Dublin,Junior Data Analyst,Dublin,33846,1,"Statistics, Python, Tableau, Power BI, Pivot Tables",Hybrid,2025-11-29,238
+406,Salesforce Dublin,Full Stack Developer,Limerick,62253,5,"Node.js, SQL, Git, React, JavaScript",No,2026-03-09,84
+407,Indeed Dublin,Business Analyst,Cork,35345,2,"JIRA, SQL, Power BI",Hybrid,2026-01-26,256
+408,Google Ireland,Frontend Developer,Kildare,49817,6,"REST APIs, CSS, HTML",No,2026-03-28,101
+409,IBM Ireland,Data Engineer,Cork,68368,3,"AWS, SQL, Airflow, Docker, ETL, Python",Hybrid,2026-05-06,144
+410,Mastercard Dublin,Business Analyst,Cork,52430,6,"Agile, SQL, Excel, Stakeholder Management, JIRA",No,2026-04-28,144
+411,Deloitte Ireland,Full Stack Developer,Waterford,64121,2,"Node.js, JavaScript, React, Docker",No,2026-05-21,142
+412,IBM Ireland,Junior Software Developer,Dublin,41717,2,"Python, JavaScript, Agile, SQL, REST APIs, CSS",No,2026-02-28,195
+413,LinkedIn Dublin,Frontend Developer,Dublin,41039,3,"JavaScript, React, REST APIs, HTML, Git",Yes,2026-01-07,133
+414,Bank of Ireland,Data Engineer,Galway,50413,2,"Docker, Airflow, SQL",Yes,2026-02-02,240
+415,Indeed Dublin,Data Analyst,Remote,44830,6,"Data Modelling, ETL, Power BI, DAX, Python, Excel",Yes,2026-05-16,134
+416,IBM Ireland,Frontend Developer,Dublin,60923,4,"React, HTML, JavaScript, REST APIs, TypeScript",Yes,2025-12-15,90
+417,LinkedIn Dublin,Business Analyst,Dublin,54159,6,"Agile, SQL, Excel",Yes,2025-12-29,195
+418,Meta Dublin,Data Analyst,Cork,46150,2,"DAX, SQL, ETL, Excel",No,2025-12-17,83
+419,Google Ireland,Backend Developer,Limerick,48519,5,"Docker, Java, SQL, REST APIs",No,2026-04-07,73
+420,Deloitte Ireland,Business Analyst,Dublin,36293,6,"Stakeholder Management, Agile, JIRA, Power BI, Visio, SQL",No,2026-01-01,170
+421,Indeed Dublin,Frontend Developer,Cork,49021,4,"JavaScript, TypeScript, React, CSS",No,2026-03-20,5
+422,Indeed Dublin,Backend Developer,Cork,57420,5,"Python, REST APIs, SQL, Java",Yes,2026-05-10,273
+423,Microsoft Ireland,Frontend Developer,Meath,58070,2,"TypeScript, HTML, Git, CSS",Hybrid,2026-03-05,39
+424,Meta Dublin,Junior Data Analyst,Dublin,30126,3,"SQL, Excel, Statistics, Python",Hybrid,2026-05-01,255
+425,LinkedIn Dublin,Backend Developer,Dublin,65446,2,"Python, SQL, Java, AWS, Docker",No,2025-12-10,36
+426,AIB,Junior BI Developer,Cork,39142,0,"DAX, Power BI, ETL, Excel, Data Modelling, SQL",Yes,2026-05-07,123
+427,IBM Ireland,Backend Developer,Waterford,57626,2,"Java, REST APIs, AWS, Git",Hybrid,2026-01-04,300
+428,Deloitte Ireland,Junior BI Developer,Waterford,41050,3,"ETL, Excel, Power BI, Data Modelling, DAX, SQL",No,2026-03-01,166
+429,Indeed Dublin,Backend Developer,Dublin,55638,3,"Docker, Git, AWS, SQL, REST APIs",No,2026-01-02,286
+430,HubSpot Dublin,Business Analyst,Waterford,46796,2,"Agile, Visio, Excel, JIRA, SQL, Stakeholder Management",No,2026-04-22,118
+431,Zendesk Dublin,Software Developer,Waterford,55318,3,"Docker, CI/CD, SQL",Yes,2025-12-31,24
+432,HubSpot Dublin,Frontend Developer,Dublin,51654,2,"React, HTML, Git, REST APIs",Hybrid,2026-03-22,209
+433,Zendesk Dublin,Full Stack Developer,Dublin,55124,2,"Docker, Node.js, SQL",Hybrid,2026-01-22,158
+434,Bank of Ireland,Junior Data Analyst,Galway,37441,0,"Excel, Pivot Tables, SQL, Power BI, Tableau, Statistics",Hybrid,2026-04-26,200
+435,Wayfair Ireland,Junior Data Analyst,Dublin,32993,1,"Data Cleaning, Tableau, Pivot Tables",Yes,2026-03-04,30
+436,Accenture Ireland,Data Engineer,Galway,64601,4,"SQL, AWS, Spark",Yes,2026-04-19,248
+437,Indeed Dublin,Full Stack Developer,Dublin,49615,3,"Node.js, JavaScript, SQL, Git, REST APIs, Docker",No,2026-01-23,207
+438,Zendesk Dublin,Full Stack Developer,Cork,54425,2,"React, JavaScript, Node.js, SQL",Yes,2025-12-02,216
+439,Intercom,Data Engineer,Dublin,61969,5,"SQL, Spark, Airflow, Python, Docker",Hybrid,2026-02-26,79
+440,Microsoft Ireland,Frontend Developer,Remote,41470,2,"React, Git, HTML, REST APIs",Yes,2026-05-05,80
+441,AIB,Business Analyst,Dublin,35450,6,"Stakeholder Management, Excel, Power BI, Agile, SQL",Yes,2026-03-03,109
+442,Google Ireland,Backend Developer,Remote,62146,5,"REST APIs, Docker, AWS, Java, SQL",Hybrid,2025-12-06,274
+443,Mastercard Dublin,Junior Data Analyst,Cork,32185,0,"SQL, Power BI, Excel, Tableau",Yes,2026-05-13,203
+444,Wayfair Ireland,Business Analyst,Dublin,46803,2,"Excel, Power BI, Agile",No,2026-02-18,253
+445,Google Ireland,Full Stack Developer,Limerick,65418,2,"React, REST APIs, Git",Yes,2026-01-03,276
+446,HubSpot Dublin,Business Analyst,Cork,45930,3,"Agile, Stakeholder Management, SQL, Excel, JIRA, Power BI",Hybrid,2025-12-17,146
+447,Accenture Ireland,Junior Data Analyst,Galway,32221,0,"SQL, Tableau, Power BI, Excel, Pivot Tables, Python",Hybrid,2025-12-09,200
+448,Intercom,Backend Developer,Galway,67216,4,"Docker, Java, REST APIs, Git",No,2026-03-08,282
+449,Accenture Ireland,Junior Software Developer,Remote,33387,3,"HTML, SQL, JavaScript, Git",Yes,2026-01-12,294
+450,Workday Ireland,Junior Software Developer,Dublin,35201,3,"JavaScript, Agile, Git",No,2026-05-19,160
+451,Intercom,Frontend Developer,Dublin,60868,4,"React, REST APIs, JavaScript, Git, TypeScript",Hybrid,2025-12-21,295
+452,LinkedIn Dublin,Full Stack Developer,Dublin,55566,3,"React, Docker, JavaScript, Node.js",Hybrid,2025-12-01,245
+453,Google Ireland,Junior BI Developer,Dublin,33014,2,"Excel, ETL, SQL, Power BI, DAX, Data Modelling",No,2026-02-11,118
+454,Workday Ireland,Software Developer,Limerick,69830,5,"JavaScript, CI/CD, Git, Docker",Yes,2025-12-01,223
+455,Meta Dublin,Data Engineer,Limerick,51370,3,"Airflow, Spark, AWS, Python, Docker, ETL",Hybrid,2026-01-30,280
+456,AIB,Data Engineer,Meath,74090,4,"ETL, AWS, Docker",No,2026-05-14,208
+457,Mastercard Dublin,Business Analyst,Limerick,44368,2,"SQL, Agile, Power BI, Excel, JIRA, Stakeholder Management",Hybrid,2025-12-12,261
+458,Mastercard Dublin,Data Analyst,Dublin,43890,6,"Data Modelling, Tableau, Power BI, DAX",Hybrid,2026-04-11,108
+459,Salesforce Dublin,Frontend Developer,Dublin,42955,2,"HTML, Git, React, JavaScript, CSS",Hybrid,2026-01-31,201
+460,Zendesk Dublin,Backend Developer,Dublin,65056,3,"Docker, REST APIs, AWS, Python",Yes,2026-03-02,79
+461,HubSpot Dublin,Junior Software Developer,Remote,41666,1,"SQL, Git, Agile",Yes,2026-02-01,72
+462,Bank of Ireland,Software Developer,Kildare,45115,3,"Python, Git, SQL, REST APIs, CI/CD",Hybrid,2026-01-20,248
+463,Indeed Dublin,Frontend Developer,Kildare,53439,3,"JavaScript, TypeScript, Git, REST APIs, CSS, React",Yes,2025-12-17,99
+464,Meta Dublin,Junior Software Developer,Cork,30902,0,"Python, JavaScript, Agile, CSS, Git",No,2026-05-04,96
+465,HubSpot Dublin,Junior Software Developer,Dublin,41011,2,"Git, HTML, REST APIs, CSS, Agile",No,2026-05-03,199
+466,Stripe Ireland,Data Analyst,Dublin,52002,4,"Excel, Tableau, Python",Hybrid,2025-11-30,216
+467,Intercom,Backend Developer,Limerick,51876,4,"REST APIs, Python, Git, AWS",No,2025-12-01,167
+468,LinkedIn Dublin,Business Analyst,Remote,52216,5,"SQL, JIRA, Stakeholder Management, Agile, Power BI",Yes,2025-12-16,124
+469,AIB,Business Analyst,Meath,41342,6,"Excel, Visio, Agile",No,2026-04-26,216
+470,HubSpot Dublin,Junior Data Analyst,Cork,33468,2,"Python, SQL, Data Cleaning, Excel, Power BI",Hybrid,2026-05-09,286
+471,Intercom,Junior BI Developer,Galway,30100,0,"ETL, DAX, Data Modelling",Yes,2026-01-01,104
+472,Mastercard Dublin,Junior BI Developer,Waterford,35536,3,"Excel, Power BI, SQL, ETL, Data Modelling, DAX",Hybrid,2026-03-02,33
+473,Salesforce Dublin,Backend Developer,Meath,54808,2,"REST APIs, AWS, Python, Java, SQL",Yes,2026-03-03,148
+474,Workday Ireland,Junior Data Analyst,Dublin,33556,0,"Power BI, Tableau, Pivot Tables, Python, Excel, Statistics",No,2026-03-09,216
+475,Deloitte Ireland,Data Analyst,Waterford,54287,2,"ETL, Tableau, Power BI, Python",No,2026-03-10,24
+476,Wayfair Ireland,Software Developer,Cork,48034,4,"Python, SQL, Git, Docker, JavaScript, CI/CD",No,2026-01-23,78
+477,Microsoft Ireland,Data Analyst,Galway,54913,2,"Tableau, ETL, SQL, DAX",No,2026-01-13,27
+478,AIB,Full Stack Developer,Kildare,50853,4,"SQL, JavaScript, Docker, Node.js, Git",Yes,2026-03-08,103
+479,Microsoft Ireland,Business Analyst,Dublin,44065,2,"Visio, Agile, Excel, Power BI, JIRA",Hybrid,2026-03-17,291
+480,HubSpot Dublin,Backend Developer,Cork,48354,6,"REST APIs, SQL, AWS, Git",Yes,2026-04-20,92
+481,Microsoft Ireland,Data Analyst,Meath,48203,5,"DAX, SQL, Python, Data Modelling, Tableau",Yes,2026-05-14,49
+482,HubSpot Dublin,Data Engineer,Kildare,62842,4,"Airflow, ETL, Docker, AWS",Yes,2026-02-24,278
+483,HubSpot Dublin,Data Analyst,Dublin,53259,5,"Python, Data Modelling, ETL, Tableau",No,2026-01-30,123
+484,Google Ireland,Software Developer,Limerick,49709,2,"REST APIs, Git, JavaScript, Java, Docker",No,2026-01-22,62
+485,Workday Ireland,Junior BI Developer,Galway,37842,0,"SQL, DAX, Data Modelling, Excel, Power BI, ETL",No,2026-04-29,277
+486,AIB,Frontend Developer,Dublin,53133,6,"React, TypeScript, REST APIs, Git, CSS, HTML",No,2026-02-28,227
+487,Intercom,Full Stack Developer,Dublin,59213,5,"React, Docker, JavaScript, SQL",No,2025-12-26,289
+488,Intercom,Data Analyst,Dublin,52588,5,"Excel, Tableau, SQL, DAX",No,2025-12-02,258
+489,Accenture Ireland,Junior Data Analyst,Dublin,29483,3,"Power BI, Tableau, Data Cleaning, SQL",Hybrid,2025-12-08,154
+490,Amazon AWS Ireland,Data Engineer,Galway,70171,6,"SQL, Docker, Spark, ETL, AWS, Airflow",Yes,2026-02-27,266
+491,Salesforce Dublin,Data Engineer,Remote,54179,2,"Python, Spark, ETL, Docker, AWS",No,2026-01-03,20
+492,Deloitte Ireland,Software Developer,Waterford,59146,5,"REST APIs, CI/CD, Git, SQL, Docker, JavaScript",Yes,2026-04-02,101
+493,Google Ireland,Backend Developer,Dublin,57602,2,"AWS, Docker, Java, SQL, Git",Hybrid,2026-04-22,13
+494,IBM Ireland,Junior Software Developer,Remote,41818,1,"SQL, JavaScript, Python, Agile, HTML, CSS",No,2025-12-23,265
+495,Bank of Ireland,Data Engineer,Kildare,68089,6,"AWS, Spark, SQL, ETL, Docker, Python",No,2026-01-19,215
+496,Zendesk Dublin,Backend Developer,Cork,63885,5,"Python, AWS, REST APIs, Docker, SQL",Hybrid,2026-04-28,45
+497,Amazon AWS Ireland,Junior Software Developer,Dublin,41963,2,"Agile, CSS, Python, SQL, REST APIs",Hybrid,2026-01-26,32
+498,IBM Ireland,Junior BI Developer,Kildare,38765,2,"Excel, ETL, Data Modelling",No,2026-03-03,153
+499,HubSpot Dublin,Junior Software Developer,Kildare,30578,0,"CSS, Python, REST APIs, HTML, JavaScript",No,2026-05-13,253
+500,Stripe Ireland,Data Analyst,Kildare,42155,4,"Excel, Power BI, Python",Yes,2026-03-16,62

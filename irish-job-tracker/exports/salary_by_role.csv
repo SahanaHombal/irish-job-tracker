@@ -1,0 +1,11 @@
+role,avg_salary,min_salary,max_salary,listings
+Data Engineer,62127.0,50413,74090,46
+Software Developer,59905.0,45115,69830,44
+Full Stack Developer,59534.0,48081,71569,51
+Backend Developer,55338.0,45240,67229,45
+Frontend Developer,49546.0,40565,61427,51
+Data Analyst,45918.0,38035,54913,56
+Business Analyst,44320.0,35345,54159,53
+Junior Software Developer,36474.0,30378,41963,53
+Junior BI Developer,36030.0,30023,41769,50
+Junior Data Analyst,32370.0,28104,37913,51
